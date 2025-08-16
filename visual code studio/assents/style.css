@@ -1,0 +1,17 @@
+.body{
+    background-color:#f8f8ff;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.cabecalho{
+    text-align: center;
+    background-image: url(https://media.istockphoto.com/id/1287456867/pt/foto/clear-night-sky-with-milky-way-and-huge-amount-of-stars.jpg?s=612x612&w=0&k=20&c=n80RQg0jHdXuXLbZPFbPb3JHIYFYBQYgBbKFCQ8pxNI=);
+    margin: 0;
+    padding: 1em;
+    color: #f8f8ff;
+    margin-top: 0%;
+    border:none;
+}
