@@ -1,17 +1,56 @@
-.body{
-    background-color:#f8f8ff;
-    text-align: center;
-    margin: 0;
-    padding: 0;
-    
+/* Resetzinho útil - evita problema de espaçamento */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background-color: #f8f8ff;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
-.cabecalho{
-    text-align: center;
-    background-image: url(https://media.istockphoto.com/id/1287456867/pt/foto/clear-night-sky-with-milky-way-and-huge-amount-of-stars.jpg?s=612x612&w=0&k=20&c=n80RQg0jHdXuXLbZPFbPb3JHIYFYBQYgBbKFCQ8pxNI=);
-    margin: 0;
-    padding: 1em;
-    color: #f8f8ff;
-    margin-top: 0%;
-    border:none;
+/* Banner de topo em largura total */
+.cabecalho {
+  background-image: url(https://media.istockphoto.com/id/1287456867/pt/foto/clear-night-sky-with-milky-way-and-huge-amount-of-stars.jpg?s=612x612&w=0&k=20&c=n80RQg0jHdXuXLbZPFbPb3JHIYFYBQYgBbKFCQ8pxNI=);
+  background-size: cover;
+  background-position: center;
+  color: #f8f8ff;
+  text-align: center;
+  padding: 2.5rem 1rem;
 }
+
+.icones {
+  margin-right: 2rem;
+}
+
+.icones i {
+  font-size: 1.5rem;
+  color: #00008B;
+  cursor: pointer;
+}
+
+.icones i:hover {
+  color: black;
+}
+
+/* Container só do conteúdo textual (fora do header) */
+.conteudo {
+  max-width: 900px;     /* largura confortável de leitura */
+  margin: 0 auto;       /* centraliza */
+  padding: 1rem;        /* respiro interno */
+}
+
+
+/* Títulos centralizados */
+h2 {
+  text-align: left;
+  margin: 1.5rem 0 0.75rem;
+}
+
+/* Parágrafos justificados, com recuo e boa leitura */
+p {
+  text-align: left;
+  text-indent: 2em;     /* recuo da primeira linha */
+  line-height: 1.7;     /* espaçamento entre linhas */
+  margin: 0.75rem 0;    /* espaço entre parágrafos */
+}
+
+
